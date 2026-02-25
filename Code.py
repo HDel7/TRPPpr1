@@ -1,6 +1,6 @@
 arr = list()
-n = int(input("Enter number of elements: "))
-print("Enter elements: ")
+n = int(input("Anzahl der Elemente eingeben: "))
+print("Elemente eingeben: ")
 i = 0
 while (i < n):
     tmp = int(input(""))
